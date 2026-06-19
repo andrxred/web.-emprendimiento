@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terrazo Circular | Acabados Arquitectónicos Sostenibles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .bg-guajira { background-color: #DE8F6E; }
+        .bg-caribe { background-color: #6BAA9C; }
+        .bg-industrial { background-color: #8E9AAF; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-stone-200 cache">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <span class="text-xl font-bold tracking-wider text-emerald-800">TERRAZO CIRCULAR</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-stone-600">
+                    <a href="#concepto" class="hover:text-emerald-700 transition">Concepto</a>
+                    <a href="#colecciones" class="hover:text-emerald-700 transition">Colecciones</a>
+                    <a href="#proceso" class="hover:text-emerald-700 transition">Proceso</a>
+                    <a href="#aplicaciones" class="hover:text-emerald-700 transition">Aplicaciones</a>
+                </div>
+                <div>
+                    <a href="#contacto" class="bg-emerald-800 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-emerald-950 transition">
+                        Contacto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-stone-900 text-white py-24 md:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <span class="text-emerald-400 uppercase tracking-widest text-xs font-semibold bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-800/50">Innovación y Economía Circular</span>
+            <h1 class="text-4xl md:text-6xl font-light tracking-tight mt-6 mb-8">
+                Transformamos los escombros de hoy en los <span class="font-semibold text-emerald-300">acabados arquitectónicos</span> del mañana.
+            </h1>
+            <p class="text-lg md:text-xl text-stone-300 max-w-3xl mx-auto font-light leading-relaxed mb-10">
+                No vendemos material reciclado. Creamos un acabado arquitectónico sostenible de alto diseño, donde el valor está en la estética, la durabilidad y la historia ambiental del producto.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#colecciones" class="bg-emerald-600 text-white px-6 py-3 rounded-md font-medium hover:bg-emerald-500 transition shadow-lg shadow-emerald-900/20">
+                    Ver Colecciones
+                </a>
+                <a href="#concepto" class="border border-stone-500 text-stone-200 px-6 py-3 rounded-md font-medium hover:bg-white/10 transition">
+                    Conocer el Proyecto
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="concepto" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-xs font-bold tracking-widest text-emerald-800 uppercase mb-2">El Desafío</h2>
+                <h3 class="text-3xl font-bold tracking-tight text-stone-900 mb-6">El impacto de los residuos de construcción</h3>
+                <p class="text-stone-600 mb-6 leading-relaxed">
+                    Colombia genera millones de toneladas de residuos de construcción al año, mientras que los acabados arquitectónicos suelen requerir materiales nuevos y procesos extractivos altamente contaminantes.
+                </p>
+                <div class="bg-emerald-50 border-l-4 border-emerald-700 p-4 rounded-r-md">
+                    <p class="text-sm text-emerald-900 font-medium">
+                        <strong>Nuestra propuesta:</strong> Reducir residuos, disminuir la extracción de agregados, crear acabados sostenibles e impulsar con fuerza la economía circular.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200/80">
+                <h3 class="text-xl font-bold text-stone-900 mb-4">¿Qué es Terrazo Circular?</h3>
+                <p class="text-stone-600 text-sm mb-6">
+                    Es una superficie tipo terrazo premium fabricada utilizando materias primas recuperadas incorporadas a una matriz cementicia o geopolimérica de baja huella de carbono. Tras el pulido, aparecen los fragmentos generando patrones únicos.
+                </p>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-3">Materiales base reciclados:</h4>
+                <div class="grid grid-cols-2 gap-2 text-sm text-stone-700 font-medium">
+                    <div class="flex items-center gap-2 bg-stone-100 p-2 rounded"><span class="w-2 h-2 rounded-full bg-sky-400"></span> Vidrio reciclado</div>
+                    <div class="flex items-center gap-2 bg-stone-100 p-2 rounded"><span class="w-2 h-2 rounded-full bg-orange-500"></span> Ladrillo triturado</div>
+                    <div class="flex items-center gap-2 bg-stone-100 p-2 rounded"><span class="w-2 h-2 rounded-full bg-red-400"></span> Cerámica triturada</div>
+                    <div class="flex items-center gap-2 bg-stone-100 p-2 rounded"><span class="w-2 h-2 rounded-full bg-stone-400"></span> Concreto reciclado</div>
+                </div>
+                <p class="text-xs text-stone-400 mt-3 italic">* Mármol recuperado bajo disponibilidad geográfica.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="colecciones" class="py-20 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold tracking-widest text-emerald-800 uppercase mb-2">Diseño y Estética</h2>
+                <h3 class="text-3xl font-bold tracking-tight text-stone-900">Colecciones Inspiradas en el Entorno</h3>
+                <p class="text-stone-600 mt-2">Líneas de diseño exclusivas que demuestran que lo sostenible también es premium.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-stone-200 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-guajira relative flex items-center justify-center text-white font-bold text-lg tracking-wider">
+                            <div class="absolute inset-0 opacity-40 bg-[radial-gradient(#cc5a37_2px,transparent_1px)] [background-size:12px_12px]"></div>
+                            <span>COLECCIÓN GUAJIRA</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-stone-900 mb-2">Inspiración Desértica</h4>
+                            <p class="text-stone-600 text-sm mb-4">Evoca las tonalidades cálidas y místicas del desierto de La Guajira.</p>
+                            <ul class="text-xs space-y-2 text-stone-500">
+                                <li class="flex items-center gap-2">✓ Ladrillo rojo triturado</li>
+                                <li class="flex items-center gap-2">✓ Arena local seleccionada</li>
+                                <li class="flex items-center gap-2">✓ Tonalidades tierra y terracota</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-stone-200 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-caribe relative flex items-center justify-center text-white font-bold text-lg tracking-wider">
+                            <div class="absolute inset-0 opacity-30 bg-[radial-gradient(#2d6a5e_3px,transparent_1px)] [background-size:16px_16px]"></div>
+                            <span>COLECCIÓN CARIBE</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-stone-900 mb-2">Esencia Marina</h4>
+                            <p class="text-stone-600 text-sm mb-4">Una combinación fresca que emula los matices y reflejos del mar Caribe.</p>
+                            <ul class="text-xs space-y-2 text-stone-500">
+                                <li class="flex items-center gap-2">✓ Vidrio azul y verde reciclado</li>
+                                <li class="flex items-center gap-2">✓ Matriz de cemento blanco puro</li>
+                                <li class="flex items-center gap-2">✓ Acabado traslúcido y vibrante</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-stone-200 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 bg-industrial relative flex items-center justify-center text-white font-bold text-lg tracking-wider">
+                            <div class="absolute inset-0 opacity-40 bg-[radial-gradient(#4a5568_2px,transparent_1px)] [background-size:10px_10px]"></div>
+                            <span>COLECCIÓN INDUSTRIAL</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-stone-900 mb-2">Estilo Contemporáneo</h4>
+                            <p class="text-stone-600 text-sm mb-4">Diseño minimalista y moderno pensado para espacios urbanos y vanguardistas.</p>
+                            <ul class="text-xs space-y-2 text-stone-500">
+                                <li class="flex items-center gap-2">✓ Concreto de demolición procesado</li>
+                                <li class="flex items-center gap-2">✓ Vidrio transparente reciclado</li>
+                                <li class="flex items-center gap-2">✓ Paleta de tonos grises y neutros</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proceso" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-xs font-bold tracking-widest text-emerald-800 uppercase mb-2">Trazabilidad</h2>
+            <h3 class="text-3xl font-bold tracking-tight text-stone-900">De Residuo a Producto Premium</h3>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-lg border border-stone-200">
+                <span class="text-3xl font-bold text-emerald-200 block mb-2">01</span>
+                <h4 class="font-bold text-stone-900 mb-1 text-sm">Recolección y Clasificación</h4>
+                <p class="text-xs text-stone-500">Separación rigurosa de los escombros por tipo de material y color.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg border border-stone-200">
+                <span class="text-3xl font-bold text-emerald-200 block mb-2">02</span>
+                <h4 class="font-bold text-stone-900 mb-1 text-sm">Trituración y Tamizado</h4>
+                <p class="text-xs text-stone-500">Control estricto de la granulometría para lograr el diseño óptimo.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg border border-stone-200">
+                <span class="text-3xl font-bold text-emerald-200 block mb-2">03</span>
+                <h4 class="font-bold text-stone-900 mb-1 text-sm">Mezcla y Moldeado</h4>
+                <p class="text-xs text-stone-500">Fusión con aglomerantes ecológicos y vertido en moldes.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg border border-stone-200">
+                <span class="text-3xl font-bold text-emerald-200 block mb-2">04</span>
+                <h4 class="font-bold text-stone-900 mb-1 text-sm">Curado y Pulido</h4>
+                <p class="text-xs text-stone-500">Proceso final de desbaste donde emergen los patrones únicos y brillantes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="aplicaciones" class="py-20 bg-stone-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="md:col-span-1">
+                    <h2 class="text-xs font-bold tracking-widest text-emerald-400 uppercase mb-2">Versatilidad</h2>
+                    <h3 class="text-3xl font-bold tracking-tight mb-4">Diseño Sin Límites</h3>
+                    <p class="text-stone-400 text-sm leading-relaxed mb-6">
+                        Nuestros paneles prefabricados se adaptan tanto al interiorismo residencial como al equipamiento de gran escala e infraestructura urbana.
+                    </p>
+                    <div class="border-t border-stone-800 pt-6">
+                        <h4 class="text-xs uppercase font-bold text-stone-500 mb-2">Clientes Potenciales</h4>
+                        <p class="text-xs text-stone-300">Arquitectos, Diseñadores de interiores, Constructoras, Hoteles, Restaurantes y Proyectos VIS sostenibles.</p>
+                    </div>
+                </div>
+                <div class="md:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-4">
+                    <div class="p-6 bg-stone-800/50 rounded-xl border border-stone-800 text-center">
+                        <span class="block text-emerald-400 font-semibold mb-2">Pisos y Muros</span>
+                        <p class="text-xs text-stone-400">Interiores elegantes de alta resistencia.</p>
+                    </div>
+                    <div class="p-6 bg-stone-800/50 rounded-xl border border-stone-800 text-center">
+                        <span class="block text-emerald-400 font-semibold mb-2">Mesones</span>
+                        <p class="text-xs text-stone-400">Para cocinas, baños y restaurantes de autor.</p>
+                    </div>
+                    <div class="p-6 bg-stone-800/50 rounded-xl border border-stone-800 text-center">
+                        <span class="block text-emerald-400 font-semibold mb-2">Mobiliario Urbano</span>
+                        <p class="text-xs text-stone-400">Bancas, mesas y elementos de paisajismo público.</p>
+                    </div>
+                    <div class="p-6 bg-stone-800/50 rounded-xl border border-stone-800 text-center">
+                        <span class="block text-emerald-400 font-semibold mb-2">Fachadas Ventiladas</span>
+                        <p class="text-xs text-stone-400">Aislamiento térmico con identidad única.</p>
+                    </div>
+                    <div class="p-6 bg-stone-800/50 rounded-xl border border-stone-800 text-center">
+                        <span class="block text-emerald-400 font-semibold mb-2">Paneles Decorativos</span>
+                        <p class="text-xs text-stone-400">Módulos artísticos listos para instalar.</p>
+                    </div>
+                    <div class="p-6 bg-stone-800/50 rounded-xl border border-stone-800 text-center">
+                        <span class="block text-emerald-400 font-semibold mb-2">Cubiertas</span>
+                        <p class="text-xs text-stone-400">Superficies transitables de alta durabilidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 max-w-3xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold tracking-tight text-stone-900">¿Tienes un proyecto en mente?</h2>
+            <p class="text-stone-600 mt-2 text-sm">Escríbenos para solicitar muestras físicas, cotizaciones o resolver dudas técnicas.</p>
+        </div>
+        <form class="space-y-4 bg-white p-8 rounded-xl shadow-sm border border-stone-200" onsubmit="alert('¡Mensaje enviado con éxito (Simulación)!'); return false;">
+            <div class="grid grid-cols-2 gap-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-stone-500 mb-1">Nombre</label>
+                    <input type="text" required class="w-full p-2.5 text-sm bg-stone-50 border border-stone-200 rounded focus:outline-none focus:border-emerald-600">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-stone-500 mb-1">Empresa / Estudio</label>
+                    <input type="text" class="w-full p-2.5 text-sm bg-stone-50 border border-stone-200 rounded focus:outline-none focus:border-emerald-600">
+                </div>
+            </div>
+            <div>
+                <label class="block text-xs font-bold uppercase text-stone-500 mb-1">Correo Electrónico</label>
+                <input type="email" required class="w-full p-2.5 text-sm bg-stone-50 border border-stone-200 rounded focus:outline-none focus:border-emerald-600">
+            </div>
+            <div>
+                <label class="block text-xs font-bold uppercase text-stone-500 mb-1">Mensaje</label>
+                <textarea rows="4" required class="w-full p-2.5 text-sm bg-stone-50 border border-stone-200 rounded focus:outline-none focus:border-emerald-600" placeholder="Cuéntanos sobre tu obra o requerimiento académico..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-emerald-800 text-white py-3 rounded font-medium hover:bg-emerald-900 transition">
+                Enviar Mensaje
+            </button>
+        </form>
+    </section>
+
+    <footer class="bg-stone-100 border-t border-stone-200 py-8 text-center text-xs text-stone-500">
+        <p>&copy; 2026 Terrazo Circular. Todos los derechos reservados.</p>
+        <p class="mt-1 text-stone-400">Diseño Sostenible para la Arquitectura del Mañana.</p>
+    </footer>
+
+</body>
+</html>
